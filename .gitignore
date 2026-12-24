@@ -15,3 +15,6 @@ clean-app/playwright-report/
 scripts/capture*.mjs
 scripts/rebrand.py
 scripts/package*.py
+.wrangler/
+.dev.vars
+.dev.vars.*
