@@ -86,6 +86,15 @@ Stages PDF.js and BusyTeX WASM assets, builds the Vite web bundle, and prerender
 npm run build:web
 ```
 
+### Deploy to Cloudflare Workers
+
+[wrangler.jsonc](./wrangler.jsonc) serves the compiled bundle from `clean-app/dist-web/`. Configure your Cloudflare Workers Build settings from the repository root (`/`):
+
+- **Build command:** `npm --prefix clean-app ci && VITE_BASE=/ npm --prefix clean-app run build`
+- **Deploy command:** `npx wrangler deploy`
+
+Note: [clean-app/public/.assetsignore](./clean-app/public/.assetsignore) excludes `tex/wasm/busytex.wasm` (30.79 MiB) from Workers Static Assets due to Cloudflare's 25 MiB per-file limit.
+
 ### Package Chrome MV3 Extension
 
 Stages assets, builds the Vite extension bundle into `clean-app/dist-ext/`, verifies MV3 CSP invariants, and packages `clean-app/dotcraft-ext.zip`:
