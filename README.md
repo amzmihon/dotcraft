@@ -88,12 +88,16 @@ npm run build:web
 
 ### Deploy to Cloudflare Workers
 
-[wrangler.jsonc](./wrangler.jsonc) serves the compiled bundle from `clean-app/dist-web/`. Configure your Cloudflare Workers Build settings from the repository root (`/`):
+[wrangler.jsonc](./wrangler.jsonc) serves the compiled bundle from `clean-app/dist-web/`. Deployments are handled by [.github/workflows/deploy-cloudflare.yml](./.github/workflows/deploy-cloudflare.yml) on pushes to `main`.
 
-- **Build command:** `npm --prefix clean-app ci && VITE_BASE=/ npm --prefix clean-app run build`
-- **Deploy command:** `npx wrangler deploy`
+1. **Add GitHub Repository Secrets** (**Settings → Secrets and variables → Actions**):
+   - `CLOUDFLARE_API_TOKEN` — Cloudflare API token with **Workers Scripts: Edit** permission.
+   - `CLOUDFLARE_ACCOUNT_ID` — Your Cloudflare Account ID.
+2. **Disable Cloudflare's auto-build trigger** in the Cloudflare dashboard (**Workers & Pages → dotcraft → Settings → Builds & deployments**) so Cloudflare's build runner does not run a conflicting auto-build alongside GitHub Actions.
 
-Note: [clean-app/public/.assetsignore](./clean-app/public/.assetsignore) excludes `tex/wasm/busytex.wasm` (30.79 MiB) from Workers Static Assets due to Cloudflare's 25 MiB per-file limit.
+Notes:
+- [clean-app/public/.assetsignore](./clean-app/public/.assetsignore) excludes `tex/wasm/busytex.wasm` (30.79 MiB) from Workers Static Assets due to Cloudflare's 25 MiB per-file limit.
+- Cloudflare Workers **Free** limits static assets to **20,000 files per version**; the full 22-locale prerendered `dist-web/` currently emits ~25,453 files.
 
 ### Package Chrome MV3 Extension
 
