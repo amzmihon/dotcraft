@@ -1,6 +1,6 @@
-import { Code2, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { useT } from '../../i18n';
-import { XLogoIcon } from '../layout/Icons';
+import { GitHubLogoIcon, XLogoIcon } from '../layout/Icons';
 
 export function ContactPage() {
   const { t } = useT();
@@ -41,7 +41,7 @@ export function ContactPage() {
         </a>
 
         <a
-          href="https://github.com/amzmihon"
+          href="https://x.com/amz_mihon"
           target="_blank"
           rel="noopener noreferrer"
           className="p-5 bg-[var(--surface)] jk-tactile space-y-3"
@@ -62,7 +62,7 @@ export function ContactPage() {
           <p className="text-xs text-[var(--ink-muted)] leading-relaxed">
             {t('pages.contact.xDesc')}
           </p>
-          <div className="font-mono-jk text-xs font-bold underline">@amzmihon</div>
+          <div className="font-mono-jk text-xs font-bold underline">@amz_mihon</div>
         </a>
 
         <a
@@ -81,7 +81,7 @@ export function ContactPage() {
               borderRadius: 'var(--radius-sm)'
             }}
           >
-            <Code2 className="w-5 h-5" aria-hidden="true" />
+            <GitHubLogoIcon className="w-5 h-5" />
           </span>
           <h2 className="text-base font-extrabold">{t('pages.contact.githubTitle')}</h2>
           <p className="text-xs text-[var(--ink-muted)] leading-relaxed">

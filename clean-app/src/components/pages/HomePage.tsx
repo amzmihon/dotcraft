@@ -8,7 +8,7 @@ import {
   getFeaturedTools,
   getToolsByCategory
 } from '../../tools/registry';
-import { CategoryIcon, XLogoIcon } from '../layout/Icons';
+import { CategoryIcon, GitHubLogoIcon } from '../layout/Icons';
 
 export interface HomePageProps {
   onNavigate: (canonicalPath: string) => void;
@@ -196,7 +196,7 @@ export function HomePage({
                 borderRadius: 'var(--radius-sm)'
               }}
             >
-              <XLogoIcon className="w-4 h-4" />
+              <GitHubLogoIcon className="w-4 h-4" />
               <span>{t('home.ctaFollowX')}</span>
             </a>
 

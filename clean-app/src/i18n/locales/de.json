@@ -153,7 +153,7 @@
       "emailTitle": "Direkte E-Mail",
       "emailDesc": "Der schnellste Weg, amzmihon für Sponsoring, Feedback oder Datenschutzanfragen zu erreichen.",
       "xTitle": "Auf X folgen",
-      "xDesc": "Updates, neue Offline-Browser-Tools und Build-in-Public-Notizen von @amzmihon.",
+      "xDesc": "Updates, neue Offline-Browser-Tools und Build-in-Public-Notizen von @amz_mihon.",
       "githubTitle": "GitHub-Repository",
       "githubDesc": "Clean-Room-Quellcode einsehen, Issues melden oder Releases verfolgen."
     },
@@ -238,7 +238,7 @@
       "badge": "KEINE SERVERKOSTEN",
       "title": "dotcraft unterstützen",
       "message": "Ich habe keine Serverkosten — kauf mir also keinen Kaffee, sondern folge mir einfach auf X!",
-      "cta": "@amzmihon auf X folgen",
+      "cta": "@amz_mihon auf X folgen",
       "later": "Vielleicht später",
       "dismiss": "Nicht mehr anzeigen"
     }

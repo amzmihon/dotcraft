@@ -18,7 +18,7 @@ import { useT } from '../../i18n';
 import { setSidebarCollapsed, usePreferences } from '../../state/preferences';
 import { CATEGORY_METAS, getToolsByCategory } from '../../tools/registry';
 import { resolveAssetUrl } from '../../utils/assets';
-import { CategoryIcon, XLogoIcon } from './Icons';
+import { CategoryIcon, GitHubLogoIcon } from './Icons';
 
 export interface SidebarProps {
   route: ParsedRoute;
@@ -290,7 +290,7 @@ export function Sidebar({
           }}
           title={t('nav.followOnX')}
         >
-          <XLogoIcon className="w-3.5 h-3.5 shrink-0" />
+          <GitHubLogoIcon className="w-3.5 h-3.5 shrink-0" />
           {!collapsed && <span className="truncate">{t('nav.followOnX')}</span>}
         </a>
 

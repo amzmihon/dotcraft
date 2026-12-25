@@ -153,7 +153,7 @@
       "emailTitle": "Email Langsung",
       "emailDesc": "Cara tercepat menghubungi amzmihon untuk sponsor, masukan, atau pertanyaan privasi.",
       "xTitle": "Ikuti di X",
-      "xDesc": "Pembaruan, alat browser offline baru, dan catatan pengembangan terbuka dari @amzmihon.",
+      "xDesc": "Pembaruan, alat browser offline baru, dan catatan pengembangan terbuka dari @amz_mihon.",
       "githubTitle": "Repositori GitHub",
       "githubDesc": "Periksa kode sumber clean-room, laporkan masalah, atau ikuti rilis terbaru."
     },
@@ -238,7 +238,7 @@
       "badge": "TANPA BIAYA SERVER",
       "title": "Dukung dotcraft",
       "message": "Saya tidak punya biaya server, jadi jangan traktir saya kopi — ikuti saja saya di X!",
-      "cta": "Ikuti @amzmihon di X",
+      "cta": "Ikuti @amz_mihon di X",
       "later": "Nanti saja",
       "dismiss": "Jangan tampilkan lagi"
     }

@@ -153,7 +153,7 @@
       "emailTitle": "Direct e-mailen",
       "emailDesc": "De snelste manier om amzmihon te bereiken voor sponsoring, feedback of privacyvragen.",
       "xTitle": "Volgen op X",
-      "xDesc": "Updates, nieuwe offline browsertools en build-in-public-berichten van @amzmihon.",
+      "xDesc": "Updates, nieuwe offline browsertools en build-in-public-berichten van @amz_mihon.",
       "githubTitle": "GitHub-repository",
       "githubDesc": "Bekijk de clean-room broncode, dien issues in of volg nieuwe releases."
     },
@@ -238,7 +238,7 @@
       "badge": "GEEN SERVERKOSTEN",
       "title": "Steun dotcraft",
       "message": "Ik heb geen serverkosten, dus koop geen kop koffie voor me — volg me in plaats daarvan op X!",
-      "cta": "Volg @amzmihon op X",
+      "cta": "Volg @amz_mihon op X",
       "later": "Misschien later",
       "dismiss": "Niet meer tonen"
     }

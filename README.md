@@ -6,6 +6,7 @@
 
 - **Web App**: [https://dotcraft.amzmihon.com](https://dotcraft.amzmihon.com)
 - **GitHub**: [https://github.com/amzmihon](https://github.com/amzmihon)
+- **X**: [https://x.com/amz_mihon](https://x.com/amz_mihon)
 - **Contact**: `dotcraft@amzmihon.com`
 - **License**: [MIT](./LICENSE)
 

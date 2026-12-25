@@ -153,7 +153,7 @@
       "emailTitle": "Direct Email",
       "emailDesc": "Fastest way to reach amzmihon for sponsorships, feedback, or privacy inquiries.",
       "xTitle": "Follow on X",
-      "xDesc": "Updates, new offline browser tools, and build-in-public notes from @amzmihon.",
+      "xDesc": "Updates, new offline browser tools, and build-in-public notes from @amz_mihon.",
       "githubTitle": "GitHub Repository",
       "githubDesc": "Inspect the clean-room source code, file issues, or follow releases."
     },
@@ -238,7 +238,7 @@
       "badge": "NO SERVER COSTS",
       "title": "Support dotcraft",
       "message": "I have no server costs, so don’t buy me a coffee — follow me on X instead!",
-      "cta": "Follow @amzmihon on X",
+      "cta": "Follow @amz_mihon on X",
       "later": "Maybe later",
       "dismiss": "Don't show again"
     }

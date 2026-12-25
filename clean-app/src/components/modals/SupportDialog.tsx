@@ -61,7 +61,7 @@ export function SupportDialog({ open, onClose }: SupportDialogProps) {
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <a
-            href="https://github.com/amzmihon"
+            href="https://x.com/amz_mihon"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => {

@@ -153,7 +153,7 @@
       "emailTitle": "E-mail direto",
       "emailDesc": "A forma mais rápida de falar com amzmihon sobre patrocínios, feedback ou dúvidas de privacidade.",
       "xTitle": "Seguir no X",
-      "xDesc": "Atualizações, novas ferramentas offline de navegador e notas de desenvolvimento aberto de @amzmihon.",
+      "xDesc": "Atualizações, novas ferramentas offline de navegador e notas de desenvolvimento aberto de @amz_mihon.",
       "githubTitle": "Repositório GitHub",
       "githubDesc": "Inspecione o código-fonte clean-room, abra issues ou acompanhe os lançamentos."
     },
@@ -238,7 +238,7 @@
       "badge": "SEM CUSTOS DE SERVIDOR",
       "title": "Apoie o dotcraft",
       "message": "Não tenho custos de servidor, então não me pague um café — siga-me no X!",
-      "cta": "Seguir @amzmihon no X",
+      "cta": "Seguir @amz_mihon no X",
       "later": "Talvez depois",
       "dismiss": "Não mostrar novamente"
     }

@@ -153,7 +153,7 @@
       "emailTitle": "Email trực tiếp",
       "emailDesc": "Cách nhanh nhất để liên hệ với amzmihon về tài trợ, góp ý hoặc vấn đề quyền riêng tư.",
       "xTitle": "Theo dõi trên X",
-      "xDesc": "Cập nhật mới, công cụ trình duyệt ngoại tuyến mới và nhật ký phát triển công khai từ @amzmihon.",
+      "xDesc": "Cập nhật mới, công cụ trình duyệt ngoại tuyến mới và nhật ký phát triển công khai từ @amz_mihon.",
       "githubTitle": "Kho lưu trữ GitHub",
       "githubDesc": "Kiểm tra mã nguồn sạch, gửi báo cáo lỗi hoặc theo dõi các bản phát hành."
     },
@@ -238,7 +238,7 @@
       "badge": "KHÔNG PHÍ MÁY CHỦ",
       "title": "Ủng hộ dotcraft",
       "message": "Tôi không tốn chi phí máy chủ nên đừng mua cà phê cho tôi — hãy theo dõi tôi trên X nhé!",
-      "cta": "Theo dõi @amzmihon trên X",
+      "cta": "Theo dõi @amz_mihon trên X",
       "later": "Để sau",
       "dismiss": "Không hiển thị lại"
     }

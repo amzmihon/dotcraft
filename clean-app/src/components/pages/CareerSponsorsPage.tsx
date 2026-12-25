@@ -61,14 +61,14 @@ export function CareerSponsorsPage() {
           </a>
 
           <a
-            href="https://github.com/amzmihon"
+            href="https://x.com/amz_mihon"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold bg-white text-[#111111] jk-tactile-sm"
             style={{ border: '2px solid #111111', borderRadius: 'var(--radius-sm)' }}
           >
             <XLogoIcon className="w-4 h-4" />
-            <span>@amzmihon</span>
+            <span>@amz_mihon</span>
           </a>
         </div>
       </section>

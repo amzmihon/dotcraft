@@ -153,7 +153,7 @@
       "emailTitle": "直接发送邮件",
       "emailDesc": "联系 amzmihon 咨询赞助、产品反馈或隐私问题最快的方式。",
       "xTitle": "在 X 上关注",
-      "xDesc": "关注 @amzmihon 获取更新动态、全新离线浏览器工具与公开开发笔记。",
+      "xDesc": "关注 @amz_mihon 获取更新动态、全新离线浏览器工具与公开开发笔记。",
       "githubTitle": "GitHub 代码仓库",
       "githubDesc": "查阅洁净室开源代码、提交 Issue 或跟踪版本发布。"
     },
@@ -238,7 +238,7 @@
       "badge": "零服务器成本",
       "title": "支持 dotcraft",
       "message": "我没有服务器开销，所以不用请我喝咖啡 — 在 X 上关注我就好！",
-      "cta": "在 X 上关注 @amzmihon",
+      "cta": "在 X 上关注 @amz_mihon",
       "later": "以后再说",
       "dismiss": "不再提示"
     }
