@@ -109,7 +109,7 @@ test('M5.4 serves all 28 date, timer, QR/barcode & randomizer tools HTTP 200 and
   // 4. QR & Barcodes: qr-generator, ean-barcode, upc-barcode, qr-scanner
   await page.goto('/tools/qr-generator/');
   await expect(page.locator('#m54-qr-text')).toBeVisible();
-  await page.locator('#m54-qr-text').fill('https://amzmihon.com/dotcraft/m54-test');
+  await page.locator('#m54-qr-text').fill('https://dotcraft.amzmihon.com/m54-test');
   await expect(page.getByTestId('m54-primary-output').locator('img')).toBeVisible();
 
   await page.goto('/tools/ean-barcode/');

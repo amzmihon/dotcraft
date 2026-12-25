@@ -9,6 +9,6 @@
   },
   "assets": {
     "directory": "clean-app/dist-web",
-    "not_found_handling": "404-page"
+    "not_found_handling": "single-page-application"
   }
 }

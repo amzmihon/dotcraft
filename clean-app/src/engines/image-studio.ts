@@ -687,7 +687,7 @@ export function renderMockupToCanvas(
     ctx.fill();
     ctx.fillStyle = isDark ? '#a1a1aa' : '#52525b';
     ctx.font = '600 12px monospace';
-    ctx.fillText(opts.url || 'https://amzmihon.com/dotcraft/', cardX + 26, cardY + 53);
+    ctx.fillText(opts.url || 'https://dotcraft.amzmihon.com/', cardX + 26, cardY + 53);
     ctx.drawImage(img, cardX, cardY + topBarH, imgW, imgH);
   } else if (opts.kind === 'macos') {
     ctx.fillStyle = chromeSub;

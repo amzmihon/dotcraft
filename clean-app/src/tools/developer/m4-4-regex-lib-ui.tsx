@@ -15,7 +15,7 @@ export function RegexEscapeView() {
   const { setStatusText } = useToolShell();
   const [mode, setMode] = useState<RegexEscapeMode>('escape');
   const [flavor, setFlavor] = useState<RegexEscapeFlavor>('js');
-  const [input, setInput] = useState('https://amzmihon.com/dotcraft/tools/?q=(a+b)*[1.0]$');
+  const [input, setInput] = useState('https://dotcraft.amzmihon.com/tools/?q=(a+b)*[1.0]$');
 
   const output = useMemo(
     () => (mode === 'escape' ? escapeRegexString(input, flavor) : unescapeRegexString(input)),

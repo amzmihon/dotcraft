@@ -4,7 +4,7 @@
 
 **549+ free, offline, privacy-first browser tools** — images, PDFs, data, code, files, audio/video, security, and LaTeX processed 100% locally inside your browser tab. Zero uploads, zero tracking, zero server costs.
 
-- **Web App**: [https://amzmihon.com/dotcraft](https://amzmihon.com/dotcraft)
+- **Web App**: [https://dotcraft.amzmihon.com](https://dotcraft.amzmihon.com)
 - **GitHub**: [https://github.com/amzmihon](https://github.com/amzmihon)
 - **Contact**: `dotcraft@amzmihon.com`
 - **License**: [MIT](./LICENSE)

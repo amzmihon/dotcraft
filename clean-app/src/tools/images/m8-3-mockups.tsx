@@ -45,7 +45,7 @@ export function MockupStudioTool({
     gradientAngle: 135,
     theme: 'light',
     title: 'dotcraft Workspace',
-    url: 'https://amzmihon.com/dotcraft/'
+    url: 'https://dotcraft.amzmihon.com/'
   });
   const canvasRef = useRef<HTMLCanvasElement>(null);
 

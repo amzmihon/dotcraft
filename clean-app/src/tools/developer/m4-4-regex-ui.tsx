@@ -269,7 +269,7 @@ export function RegexMatchExtractorView({ initialFile, onClearInitialFile }: Too
   const { setStatusText } = useToolShell();
   const [pattern, setPattern] = useState('https?:\\/\\/[^\\s"\'<>]+');
   const [flags, setFlags] = useState('gi');
-  const [text, setText] = useState('Docs: https://amzmihon.com/dotcraft/tools/ and backup http://127.0.0.1:4179/ and https://amzmihon.com/dotcraft/tools/');
+  const [text, setText] = useState('Docs: https://dotcraft.amzmihon.com/tools/ and backup http://127.0.0.1:4179/ and https://dotcraft.amzmihon.com/tools/');
   const [groupIndex, setGroupIndex] = useState(0);
   const [deduplicate, setDeduplicate] = useState(true);
   const [sort, setSort] = useState(false);

@@ -18,7 +18,7 @@ export function M54QrUi({
   initialFile,
   onClearInitialFile
 }: ToolComponentProps & { mode: M54Mode }) {
-  const [qrText, setQrText] = useState('https://amzmihon.com/dotcraft/');
+  const [qrText, setQrText] = useState('https://dotcraft.amzmihon.com/');
   const [qrLevel, setQrLevel] = useState<QrErrorLevel>('M');
   const [qrMargin, setQrMargin] = useState(2);
   const [qrDark, setQrDark] = useState('#111111');
@@ -34,7 +34,7 @@ export function M54QrUi({
   const [vcOrg, setVcOrg] = useState('dotcraft Site');
   const [vcPhone, setVcPhone] = useState('+1-555-0199');
   const [vcEmail, setVcEmail] = useState('dotcraft@amzmihon.com');
-  const [vcUrl, setVcUrl] = useState('https://amzmihon.com/dotcraft/');
+  const [vcUrl, setVcUrl] = useState('https://dotcraft.amzmihon.com/');
 
   const [qrOutput, setQrOutput] = useState<QrRenderResult | null>(null);
   const [qrError, setQrError] = useState<string | null>(null);

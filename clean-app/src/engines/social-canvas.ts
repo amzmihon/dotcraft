@@ -121,7 +121,7 @@ export const SOCIAL_CANVAS_PRESETS: readonly SocialCanvasPreset[] = [
     aspectLabel: '1.91:1',
     defaultHeadline: 'dotcraft Site — 548+ Local Browser Tools',
     defaultSubhead: 'Images, PDFs, Data, Code & Social graphics with zero uploads.',
-    defaultBadge: 'amzmihon.com/dotcraft',
+    defaultBadge: 'dotcraft.amzmihon.com',
     safeZones: [
       { label: 'OG Card Safe Area', x: 72, y: 64, width: 1056, height: 502, color: '#6ee7b7' }
     ]

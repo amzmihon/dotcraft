@@ -6,7 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const spreadsheetPdf = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/i18n/spreadsheet-pdf.json'), 'utf8'));
 const distDir = path.join(rootDir, 'dist-web');
-const SITE_ORIGIN = 'https://amzmihon.com/dotcraft';
+const SITE_ORIGIN = 'https://dotcraft.amzmihon.com';
 
 if (!fs.existsSync(path.join(distDir, 'index.html'))) {
   console.error('[prerender] dist-web/index.html not found. Run vite build first.');
@@ -164,6 +164,9 @@ function renderShellHtml(route, locale) {
 let shellCount = 0;
 for (const locale of allLocales) {
   for (const route of routes) {
+    // Prerender all routes for English; for other locales, prerender root/category/static pages
+    // to keep total static assets well under Cloudflare Workers Free's 20,000-file limit.
+    if (locale !== 'en' && route.startsWith('/tools/')) continue;
     const localizedRoute = locale === 'en' ? route : `/${locale}${route}`;
     const relDir = localizedRoute.replace(/^\/|\/$/g, '');
     const outFile = relDir ? path.join(distDir, relDir, 'index.html') : path.join(distDir, 'index.html');

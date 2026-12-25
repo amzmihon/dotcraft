@@ -67,8 +67,8 @@ export function SocialCanvasWorkspace({
   const [ringColor, setRingColor] = useState('#111111');
   const [showSafeZones, setShowSafeZones] = useState(true);
 
-  const [ogUrl, setOgUrl] = useState('https://amzmihon.com/dotcraft/');
-  const [ogImageUrl, setOgImageUrl] = useState('https://amzmihon.com/dotcraft/og.png');
+  const [ogUrl, setOgUrl] = useState('https://dotcraft.amzmihon.com/');
+  const [ogImageUrl, setOgImageUrl] = useState('https://dotcraft.amzmihon.com/og.png');
   const [ogSiteName, setOgSiteName] = useState('dotcraft Site');
   const [ogTwitter, setOgTwitter] = useState('@amzmihon');
   const [copiedOg, setCopiedOg] = useState(false);

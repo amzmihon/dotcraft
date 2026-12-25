@@ -180,7 +180,7 @@ describe('M5.4 QR & Barcode engine', () => {
   });
 
   it('decodes QR pixel buffers round-trip via jsQR', () => {
-    const payload = 'https://amzmihon.com/dotcraft/tools/qr-scanner/';
+    const payload = 'https://dotcraft.amzmihon.com/tools/qr-scanner/';
     const matrix = QRCode.create(payload, { errorCorrectionLevel: 'M' }).modules;
     const scale = 4;
     const margin = 4;

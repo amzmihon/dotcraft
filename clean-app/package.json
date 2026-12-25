@@ -2,7 +2,7 @@
   "name": "dotcraft",
   "version": "1.0.0",
   "description": "dotcraft — Craft anything. Zero uploads. 549+ free offline browser tools for PDFs, images, data, code, files, security, and LaTeX.",
-  "homepage": "https://amzmihon.com/dotcraft",
+  "homepage": "https://dotcraft.amzmihon.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/amzmihon/dotcraft"

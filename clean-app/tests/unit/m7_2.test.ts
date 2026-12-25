@@ -234,8 +234,8 @@ describe('M7.2 social canvas engine, OG tags & fflate ZIP', () => {
     const tags = generateOgMetaTags({
       title: 'Hello "World" & <Friends>',
       description: 'Fast offline tools',
-      url: 'https://amzmihon.com/dotcraft/',
-      imageUrl: 'https://amzmihon.com/dotcraft/og.png',
+      url: 'https://dotcraft.amzmihon.com/',
+      imageUrl: 'https://dotcraft.amzmihon.com/og.png',
       twitterHandle: 'amzmihon',
       width: 1200,
       height: 630
@@ -314,7 +314,7 @@ describe('M7.2 social copy formatters & counters', () => {
     expect(lb.formatted).toBe('Line 1\n\u2063\n\u2063\nLine 2');
 
     const counts = analyzeSocialCharacterCounts(
-      'Check https://amzmihon.com/dotcraft/tools/og-image-maker/ #webdev @amzmihon'
+      'Check https://dotcraft.amzmihon.com/tools/og-image-maker/ #webdev @amzmihon'
     );
     expect(counts.urls).toBe(1);
     expect(counts.hashtags).toBe(1);
