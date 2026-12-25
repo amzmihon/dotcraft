@@ -45,12 +45,12 @@ export function HomePage({
   }, [heroQuery, toolMeta]);
 
   const QUICK_LAUNCH_SLUGS = [
-    'merge-pdf',
-    'image-compressor',
+    'pdf-merge',
+    'image-compress',
     'json-formatter',
-    'qr-code-generator',
+    'qr-generator',
     'latex-editor',
-    'aes-encrypt'
+    'encrypt-text'
   ];
 
   const handleSearchSubmit = (e: React.FormEvent) => {
