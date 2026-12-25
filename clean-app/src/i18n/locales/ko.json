@@ -240,7 +240,8 @@
       "message": "서버 비용이 전혀 들지 않으니 커피는 사주지 마시고 — 대신 X에서 팔로우해 주세요!",
       "cta": "X에서 @amz_mihon 팔로우하기",
       "later": "나중에 하기",
-      "dismiss": "다시 표시하지 않기"
+      "dismiss": "다시 표시하지 않기",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

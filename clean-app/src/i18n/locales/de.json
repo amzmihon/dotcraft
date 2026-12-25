@@ -240,7 +240,8 @@
       "message": "Ich habe keine Serverkosten — kauf mir also keinen Kaffee, sondern folge mir einfach auf X!",
       "cta": "@amz_mihon auf X folgen",
       "later": "Vielleicht später",
-      "dismiss": "Nicht mehr anzeigen"
+      "dismiss": "Nicht mehr anzeigen",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

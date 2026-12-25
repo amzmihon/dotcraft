@@ -240,7 +240,8 @@
       "message": "Ik heb geen serverkosten, dus koop geen kop koffie voor me — volg me in plaats daarvan op X!",
       "cta": "Volg @amz_mihon op X",
       "later": "Misschien later",
-      "dismiss": "Niet meer tonen"
+      "dismiss": "Niet meer tonen",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

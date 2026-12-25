@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import { useT } from '../../i18n';
 import { dismissSupportDialog } from '../../state/preferences';
-import { XLogoIcon } from '../layout/Icons';
+import { GitHubLogoIcon, XLogoIcon } from '../layout/Icons';
 
 export interface SupportDialogProps {
   open: boolean;
@@ -22,6 +22,11 @@ export function SupportDialog({ open, onClose }: SupportDialogProps) {
       dialog.close();
     }
   }, [open]);
+
+  const handleActionDismiss = () => {
+    dismissSupportDialog();
+    onClose();
+  };
 
   return (
     <dialog
@@ -64,10 +69,7 @@ export function SupportDialog({ open, onClose }: SupportDialogProps) {
             href="https://x.com/amz_mihon"
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => {
-              dismissSupportDialog();
-              onClose();
-            }}
+            onClick={handleActionDismiss}
             className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold jk-tactile-sm"
             style={{
               backgroundColor: 'var(--accent-yellow)',
@@ -76,8 +78,23 @@ export function SupportDialog({ open, onClose }: SupportDialogProps) {
               borderRadius: 'var(--radius-sm)'
             }}
           >
-            <XLogoIcon className="w-4 h-4" />
+            <XLogoIcon className="w-4 h-4 shrink-0" />
             <span>{t('dialogs.support.cta')}</span>
+          </a>
+
+          <a
+            href="https://github.com/amzmihon/dotcraft"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleActionDismiss}
+            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold bg-[var(--surface)] text-[var(--ink)] jk-tactile-sm"
+            style={{
+              border: '2px solid #111111',
+              borderRadius: 'var(--radius-sm)'
+            }}
+          >
+            <GitHubLogoIcon className="w-4 h-4 shrink-0" />
+            <span>{t('dialogs.support.githubCta')}</span>
           </a>
 
           <button
@@ -91,10 +108,7 @@ export function SupportDialog({ open, onClose }: SupportDialogProps) {
 
           <button
             type="button"
-            onClick={() => {
-              dismissSupportDialog();
-              onClose();
-            }}
+            onClick={handleActionDismiss}
             className="px-3 py-2 text-xs font-semibold text-[var(--ink-muted)] hover:text-[var(--ink)] underline cursor-pointer"
           >
             {t('dialogs.support.dismiss')}

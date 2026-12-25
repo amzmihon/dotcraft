@@ -240,7 +240,8 @@
       "message": "我没有服务器开销，所以不用请我喝咖啡 — 在 X 上关注我就好！",
       "cta": "在 X 上关注 @amz_mihon",
       "later": "以后再说",
-      "dismiss": "不再提示"
+      "dismiss": "不再提示",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

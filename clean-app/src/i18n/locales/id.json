@@ -240,7 +240,8 @@
       "message": "Saya tidak punya biaya server, jadi jangan traktir saya kopi — ikuti saja saya di X!",
       "cta": "Ikuti @amz_mihon di X",
       "later": "Nanti saja",
-      "dismiss": "Jangan tampilkan lagi"
+      "dismiss": "Jangan tampilkan lagi",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

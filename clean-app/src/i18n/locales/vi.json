@@ -240,7 +240,8 @@
       "message": "Tôi không tốn chi phí máy chủ nên đừng mua cà phê cho tôi — hãy theo dõi tôi trên X nhé!",
       "cta": "Theo dõi @amz_mihon trên X",
       "later": "Để sau",
-      "dismiss": "Không hiển thị lại"
+      "dismiss": "Không hiển thị lại",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

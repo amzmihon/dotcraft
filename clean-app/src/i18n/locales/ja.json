@@ -240,7 +240,8 @@
       "message": "サーバー費用がかかっていないのでコーヒーの差し入れは不要です。代わりに X でフォローしてもらえると嬉しいです！",
       "cta": "X で @amz_mihon をフォロー",
       "later": "あとで",
-      "dismiss": "今後表示しない"
+      "dismiss": "今後表示しない",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

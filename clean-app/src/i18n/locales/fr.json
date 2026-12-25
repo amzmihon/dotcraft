@@ -240,7 +240,8 @@
       "message": "Je n'ai aucun coût de serveur, alors ne m'offrez pas de café — suivez-moi plutôt sur X !",
       "cta": "Suivre @amz_mihon sur X",
       "later": "Plus tard",
-      "dismiss": "Ne plus afficher"
+      "dismiss": "Ne plus afficher",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {

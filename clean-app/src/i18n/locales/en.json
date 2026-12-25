@@ -237,10 +237,11 @@
     "support": {
       "badge": "NO SERVER COSTS",
       "title": "Support dotcraft",
-      "message": "I have no server costs, so don’t buy me a coffee — follow me on X instead!",
+      "message": "No server costs here—support this project by following @amz_mihon on X, starring the repo, or reporting issues on GitHub.",
       "cta": "Follow @amz_mihon on X",
       "later": "Maybe later",
-      "dismiss": "Don't show again"
+      "dismiss": "Don't show again",
+      "githubCta": "Star on GitHub"
     }
   },
   "footer": {
