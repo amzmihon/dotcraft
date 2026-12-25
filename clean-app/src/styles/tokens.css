@@ -299,31 +299,33 @@ dialog.jk-dialog:not([open]) {
   scrollbar-color: var(--ink-muted) transparent;
 }
 
-.jk-input {
-  width: 100%;
-  background-color: var(--surface);
-  color: var(--ink);
-  border: var(--border);
-  border-radius: var(--radius-sm);
-  padding-block: 0.55rem;
-  padding-inline: 0.75rem;
-  font-size: 0.925rem;
-}
+@layer components {
+  .jk-input {
+    width: 100%;
+    background-color: var(--surface);
+    color: var(--ink);
+    border: var(--border);
+    border-radius: var(--radius-sm);
+    padding-block: 0.55rem;
+    padding-inline: 0.75rem;
+    font-size: 0.925rem;
+  }
 
-.jk-input::placeholder {
-  color: var(--ink-muted);
-}
+  .jk-input::placeholder {
+    color: var(--ink-muted);
+  }
 
-.jk-select {
-  background-color: var(--surface);
-  color: var(--ink);
-  border: var(--border);
-  border-radius: var(--radius-sm);
-  padding-block: 0.4rem;
-  padding-inline: 0.65rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  cursor: pointer;
+  .jk-select {
+    background-color: var(--surface);
+    color: var(--ink);
+    border: var(--border);
+    border-radius: var(--radius-sm);
+    padding-block: 0.4rem;
+    padding-inline: 0.65rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
 }
 
 .jk-global-drop-overlay {
