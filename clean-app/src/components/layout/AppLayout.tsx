@@ -2,7 +2,6 @@ import { useState, type ReactNode } from 'react';
 import type { LocaleCode, ParsedRoute } from '../../types/tool';
 import { Footer } from './Footer';
 import { MobileNav } from './MobileNav';
-import { Sidebar } from './Sidebar';
 import { TopBar } from './TopBar';
 
 export interface AppLayoutProps {
@@ -36,12 +35,6 @@ export function AppLayout({
 
   return (
     <div className="jk-app-shell">
-      <Sidebar
-        route={route}
-        onNavigate={onNavigate}
-        onOpenSearch={onOpenCommandPalette}
-      />
-
       <div className="jk-main-column">
         <TopBar
           route={route}
